@@ -1,0 +1,27 @@
+# Scratch / exploratory scripts
+stitch.py
+homography2.py
+
+# Course PDFs (assignment + reference paper)
+TP2 CV.pdf
+Homography-15-04-29.pdf
+
+# Unused / alternate input images
+image*.jpg
+text.jpg
+kid.png
+book2.jpg
+IMG*.jpg
+picc*.jpg
+
+# Generated panoramas (keep only panorama_final.jpg)
+out.png
+panorama_auto.jpg
+panorama_center.jpg
+panorama_part3_custom.jpg
+panorama_result.jpg
+original_image_stitched_crop.jpg
+
+# Python
+__pycache__/
+*.pyc
